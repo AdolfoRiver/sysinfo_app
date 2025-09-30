@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Información del Sistema</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Información Genérica del Sistema</h1>
+
+        <div class="card">
+            <ul class="info">
+                <li><strong>Usuario:</strong> {{ info.user }}</li>
+                <li><strong>Hostname:</strong> {{ info.hostname }}</li>
+                <li><strong>Sistema Operativo:</strong> {{ info.os_name }} {{ info.os_version }}</li>
+                <li><strong>Fecha:</strong> {{ info.date }}</li>
+                <li><strong>Hora:</strong> {{ info.time }}</li>
+                <li><strong>Ruta de la aplicación:</strong> {{ info.path }}</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
+
+
